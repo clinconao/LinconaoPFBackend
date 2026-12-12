@@ -28,7 +28,7 @@
     "@types/passport-local": "^1.0.38",
     "@types/supertest": "^6.0.2",
     "chai": "^5.1.1",
-    "mocha": "^10.4.0",
+    "mocha": "^10.8.2",
     "nodemon": "^3.1.0",
     "supertest": "^7.0.0"
   },
